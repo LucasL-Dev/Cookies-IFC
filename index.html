@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exemplo de Cookies com JavaScript</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Cookies com JavaScript</h1>
+      <p class="subtitle">
+        Exemplo didático de como criar, ler e apagar cookies no navegador.
+      </p>
+
+      <div class="info-box">
+        <h2>O que é um Cookie?</h2>
+        <p>
+          Um cookie é um pequeno dado salvo pelo navegador. Ele pode guardar informações simples,
+          como o nome do usuário, tema escolhido ou preferências da página.
+        </p>
+      </div>
+
+      <form id="cookieForm">
+        <label for="nomeUsuario">Digite seu nome:</label>
+        <input
+          type="text"
+          id="nomeUsuario"
+          placeholder="Ex: Levi"
+          autocomplete="off"
+        />
+
+        <div class="buttons">
+          <button type="submit">Salvar Cookie</button>
+          <button type="button" id="btnLer">Ler Cookie</button>
+          <button type="button" id="btnApagar" class="danger">Apagar Cookie</button>
+        </div>
+      </form>
+
+      <div id="resultado" class="resultado">
+        Nenhum cookie lido ainda.
+      </div>
+
+      <section class="code-section">
+        <h2>Exemplo do Cookie criado</h2>
+        <pre><code>nomeUsuario=Levi; expires=data; path=/</code></pre>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
